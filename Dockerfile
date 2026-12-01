@@ -2,8 +2,6 @@ FROM python:3.11-slim-bullseye
 
 WORKDIR /app
 
-RUN apt-get update && apt-get install -y git build-essential
-
 COPY driver.json driver.json
 COPY requirements.txt requirements.txt
 COPY ./uc_intg_steam ./uc_intg_steam
